@@ -75,7 +75,7 @@ a,button{cursor:none;}
 .section-header{display:flex;align-items:center;gap:20px;}
 .section-num{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,4vw,56px);line-height:1;color:var(--ink);}
 .section-rule{display:block;width:32px;height:1.5px;background:rgba(17,17,16,0.2);}
-.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,4vw,56px);line-height:1;color:var(--ink);letter-spacing:0.02em;}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,4vw,56px);line-height:1;color:var(--ink);letter-spacing:0.02em;font-weight:400;}
 .section-num-light{color:var(--cream);}
 .section-rule-light{background:rgba(245,240,230,0.2);}
 .section-title-light{color:var(--cream);}
