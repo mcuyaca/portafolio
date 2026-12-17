@@ -18,6 +18,32 @@
       <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H5M13 3V11" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </span>
   </a>
+  <button id="nav-menu-btn" class="nav-menu-btn" type="button" aria-controls="mc-mobile-nav" aria-expanded="false" aria-label="Open menu">
+    <span class="nav-menu-label-sr" data-i18n="navMenuLabel">Open menu</span>
+    <span class="nav-menu-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <div id="mc-mobile-nav" class="mc-mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-links">
+      <a href="#about"      class="mobile-nav-link" data-i18n="navAbout">About</a>
+      <a href="#stack"      class="mobile-nav-link" data-i18n="navStack">Stack</a>
+      <a href="#projects"   class="mobile-nav-link" data-i18n="navWork">Work</a>
+      <a href="#experience" class="mobile-nav-link" data-i18n="navExp">Exp</a>
+      <a href="#writing"    class="mobile-nav-link" data-i18n="navWriting">Writing</a>
+      <a href="#contact"    class="mobile-nav-link" data-i18n="navContact">Contact</a>
+    </div>
+    <div class="mobile-nav-foot">
+      <div class="mobile-lang">
+        <button type="button" class="lang-pill" data-lang="en">EN</button>
+        <button type="button" class="lang-pill" data-lang="es">ES</button>
+      </div>
+      <a href="#contact" class="nav-cta mobile-nav-cta">
+        <span class="nav-cta-text" data-i18n="heroCta2">Get in Touch</span>
+        <span class="nav-cta-arrow">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H5M13 3V11" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
 </nav>
 
 <style>
@@ -68,7 +94,73 @@
   width:36px;background:var(--accent);
 }
 
+/* Mobile menu — static markup so cursor.js can bind it at init */
+.nav-menu-btn{
+  display:none;position:relative;
+  align-items:center;justify-content:center;
+  width:40px;height:40px;margin-left:16px;
+  background:none;border:1px solid rgba(245,240,230,0.12);
+  border-radius:4px;cursor:none;
+  transition:border-color 0.18s,background 0.18s;
+}
+.nav-menu-btn:hover{border-color:rgba(245,240,230,0.3);}
+.nav-menu-btn:active{background:rgba(245,240,230,0.06);}
+.nav-menu-label-sr{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+.nav-menu-bars{
+  display:flex;flex-direction:column;justify-content:center;gap:5px;width:18px;
+}
+.nav-menu-bars i{
+  display:block;width:100%;height:1.5px;background:var(--cream);
+  transition:transform 0.2s ease,opacity 0.2s ease;
+}
+.nav-menu-bars i:nth-child(2){width:70%;}
+.nav-menu-btn[aria-expanded="true"] .nav-menu-bars i:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.nav-menu-btn[aria-expanded="true"] .nav-menu-bars i:nth-child(2){opacity:0;}
+.nav-menu-btn[aria-expanded="true"] .nav-menu-bars i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+
+.mc-mobile-nav{
+  position:absolute;top:64px;left:0;right:0;z-index:1;
+  display:none;flex-direction:column;gap:24px;
+  padding:24px;background:rgba(14,14,12,0.98);
+  border-bottom:1px solid rgba(245,240,230,0.08);
+  max-height:calc(100vh - 64px);overflow-y:auto;
+  visibility:hidden;opacity:0;transform:translateY(-8px);pointer-events:none;
+  transition:opacity 0.2s ease,transform 0.2s ease,visibility 0.2s;
+}
+.mc-mobile-nav.is-open{
+  visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto;
+}
+.mobile-nav-links{display:flex;flex-direction:column;}
+.mobile-nav-link{
+  display:block;padding:14px 0;text-decoration:none;
+  border-bottom:1px solid rgba(245,240,230,0.06);
+  font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:500;
+  color:rgba(245,240,230,0.72);text-transform:uppercase;letter-spacing:0.06em;
+  transition:color 0.18s;
+}
+.mobile-nav-links .mobile-nav-link:last-child{border-bottom:none;}
+.mobile-nav-link:hover{color:var(--accent);}
+.mobile-nav-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.mobile-lang{display:inline-flex;align-items:center;gap:0;}
+.mobile-lang .lang-pill{background:none;cursor:none;}
+.mobile-nav-cta{align-self:flex-start;}
+
+.nav-menu-btn:focus-visible,
+.mobile-nav-link:focus-visible,
+.mobile-lang .lang-pill:focus-visible,
+.mobile-nav-cta:focus-visible{
+  outline:2px solid var(--accent);outline-offset:3px;
+}
+
 @media(max-width:768px){
-  .mc-nav-links{display:none!important;}
+  #mc-nav{padding:0 24px;}
+  #mc-nav > .mc-nav-links,
+  #mc-nav > #lang-toggle,
+  #mc-nav > .nav-cta{display:none!important;}
+  .nav-menu-btn{display:inline-flex;}
+  .mc-mobile-nav{display:flex;}
 }
 </style>

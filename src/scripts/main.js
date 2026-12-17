@@ -3,6 +3,7 @@ import { initCursor } from './lib/cursor.js';
 import { initProgressBar, initReveal } from './lib/scroll.js';
 import { initClock } from './lib/clock.js';
 import { initLang, applyLang } from './lib/i18n.js';
+import { initNav } from './lib/nav.js';
 import { initCarousel } from './lib/carousel.js';
 import { initForm } from './lib/form.js';
 
@@ -27,6 +28,7 @@ initCursor();
 initProgressBar();
 initClock();
 initLang();
+initNav();
 initCarousel();
 initForm();
 initReveal();

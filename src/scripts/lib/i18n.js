@@ -32,6 +32,13 @@ export function applyLang(l) {
   }
 
   lockFeaturedHeight();
+
+  document.querySelectorAll('[data-lang]').forEach(pill => {
+    pill.classList.toggle('lang-active', pill.dataset.lang === l);
+    pill.style.borderColor = pill.dataset.lang === l
+      ? 'rgba(245,240,230,0.25)'
+      : 'rgba(245,240,230,0.1)';
+  });
 }
 
 export function initLang() {
