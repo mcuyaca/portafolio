@@ -1,6 +1,7 @@
 export const TR = {
   en: {
     navAbout:'About', navStack:'Stack', navWork:'Work', navExp:'Exp', navWriting:'Writing', navContact:'Contact',
+    navMenuLabel:'Open menu',
     heroThinking:'Thinking about: async patterns',
     heroSubtitle:'Building scalable web products — from the database layer to the final pixel.',
     heroCta1:'View My Work', heroCta2:'Get in Touch',
@@ -27,6 +28,7 @@ export const TR = {
   },
   es: {
     navAbout:'Sobre mí', navStack:'Stack', navWork:'Proyectos', navExp:'Exp', navWriting:'Blog', navContact:'Contacto',
+    navMenuLabel:'Abrir menú',
     heroThinking:'Pensando en: patrones async',
     heroSubtitle:'Construyendo productos web escalables — desde la base de datos hasta el último píxel.',
     heroCta1:'Ver mi trabajo', heroCta2:'Contáctame',
