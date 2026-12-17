@@ -82,6 +82,7 @@ html.js-cursor a,html.js-cursor button,html.js-cursor .proj-tab{cursor:none;}
 
 .btn-split{
   display:inline-flex;align-items:stretch;height:48px;
+  border:0;padding:0;margin:0;background:transparent;color:inherit;font:inherit;appearance:none;
   border-radius:var(--btn-radius);overflow:hidden;text-decoration:none;
   transition:transform var(--btn-transition),box-shadow var(--btn-transition);
 }
