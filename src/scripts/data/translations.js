@@ -1,11 +1,7 @@
 export const TR = {
   en: {
-    navAbout:'About', navStack:'Stack', navWork:'Work', navExp:'Exp', navAgentic:'AI', navContact:'Contact',
+    navAbout:'About', navStack:'Stack', navWork:'Work', navExp:'Exp', navContact:'Contact',
     navMenuLabel:'Open menu',
-    agenticTitle:'AI / Agentic Engineering',
-    agenticP1:'Agentic engineering is the shift from prompting a model to designing the harness around it: the context it receives, the role it plays, the rules it must obey, and the criteria used to judge its output.',
-    agenticP2:"In Debtify, receipts arrive by email and Gemini extracts the fields. A zod schema checks the response shape before anything is stored; malformed output is rejected, not trusted. The original receipt stays in Cloudflare R2, the extracted record is written as pending for a person to review, and Supabase row-level security isolates each tenant's data. The model proposes; the system and the reviewer decide.",
-    agenticP3:'No tool calling and no autonomous coding agents here. The work is drawing that boundary — and it is the skill I want to apply to a real company problem.',
     heroThinking:'Thinking about: async patterns',
     heroSubtitle:'Building scalable web products — from the database layer to the final pixel.',
     heroCta1:'View My Work', heroCta2:'Get in Touch',
@@ -25,12 +21,8 @@ export const TR = {
     allProjects:'All projects →',
   },
   es: {
-    navAbout:'Sobre mí', navStack:'Stack', navWork:'Proyectos', navExp:'Exp', navAgentic:'IA', navContact:'Contacto',
+    navAbout:'Sobre mí', navStack:'Stack', navWork:'Proyectos', navExp:'Exp', navContact:'Contacto',
     navMenuLabel:'Abrir menú',
-    agenticTitle:'IA / Ingeniería agéntica',
-    agenticP1:'La ingeniería agéntica es el cambio de escribir prompts a diseñar el harness alrededor del modelo: el contexto que recibe, el rol que cumple, las reglas que respeta y los criterios para validar su salida.',
-    agenticP2:'En Debtify, los recibos llegan por correo y Gemini extrae los campos. Un schema de zod valida la forma de la respuesta antes de guardar nada; una salida mal formada se rechaza, no se confía en ella. El original queda en Cloudflare R2, el registro extraído se guarda como pendiente para revisión humana, y la seguridad por filas de Supabase aísla los datos de cada entidad. El modelo propone; el sistema y quien revisa deciden.',
-    agenticP3:'Aquí no hay tool calling ni agentes de código autónomos. El trabajo es dibujar ese límite, y es lo que quiero aplicar en un problema real de empresa.',
     heroThinking:'Pensando en: patrones async',
     heroSubtitle:'Construyendo productos web escalables — desde la base de datos hasta el último píxel.',
     heroCta1:'Ver mi trabajo', heroCta2:'Contáctame',
