@@ -5,7 +5,7 @@ const { projects } = Astro.props;
   {projects.map((p, i) => (
     <div class="proj-tab" class:list={{ 'proj-tab-active': i === 0 }} data-proj={i}>
       <div class="tab-num">{p.num}</div>
-      <div class="tab-title">{p.title}</div>
+      <h3 class="tab-title">{p.title}</h3>
       <div class="tab-meta">{p.type} · {p.year}</div>
     </div>
   ))}
@@ -31,7 +31,7 @@ const { projects } = Astro.props;
 .proj-tab-active .tab-num{color:var(--accent);}
 .tab-title{
   font-family:'Bebas Neue',sans-serif;font-size:18px;
-  line-height:1.1;color:var(--placeholder);margin-bottom:5px;
+  line-height:1.1;color:var(--placeholder);margin-bottom:5px;font-weight:400;
   transition:color 0.2s;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
